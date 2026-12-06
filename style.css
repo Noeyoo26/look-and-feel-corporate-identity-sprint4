@@ -6,9 +6,13 @@
     :root {
         /* Light mode (standaard) */
         --bg-page: #E5DCBC;
+        --bg-outer: #f7f5f2;
+        --bg-card: #ffffff;
+        --bg-card-soft: #f2ede9;
+        --bg-footer: #ffffff;
         --color-primary: #3F2A14;
-        --bg-surface: #E2C286;
         --color-on-surface: #3F2A14;
+        --bg-surface: #E2C286;
         --color-accent: #99CC99;
         --bg-surface-hover: #99CCCC;
 
@@ -34,12 +38,16 @@
         --space-lg: 1.5rem;
         --space-xl: 2rem;
 
-        /* Dark mode genest in :root */
+        /* Dark mode (uit styleguide.css, met leesbare vlakken) */
         @media (prefers-color-scheme: dark) {
             --bg-page: #3F2A14;
+            --bg-outer: #26190c;
+            --bg-card: #3F2A14;
+            --bg-card-soft: #E2C286;
+            --bg-footer: #2e1e0e;
             --color-primary: #F6EBDB;
-            --bg-surface: #E2C286;
             --color-on-surface: #3F2A14;
+            --bg-surface: #E2C286;
             --color-accent: #E5DCBC;
             --bg-surface-hover: #CAF1F1;
         }
@@ -52,7 +60,7 @@
     }
 
     body {
-        background-color: var(--bg-page);
+        background-color: var(--bg-card);
         color: var(--color-primary);
         font-family: var(--font-family);
         line-height: var(--line-height);
@@ -90,51 +98,53 @@
     }
 }
 
-/* ==========================================================================
-   2. APP LAYOUT
-   ========================================================================== */
+/* ========================================================================== 
+2. APP LAYOUT
+========================================================================== */
+
 html {
-    background-color: var(--bg-page);
+    background-color: var(--bg-surface)
 }
 
 body {
     width: 100%;
     max-width: 412px;
-    height: 800px;
+    height: 100dvh;
     margin: 0 auto;
     position: relative;
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 
     @media (min-width: 768px) {
         max-width: 900px;
-        height: 760px;
-        margin: 40px auto;
+        height: 90dvh;
+        margin: 5dvh auto;
         border-radius: 28px;
-        border: 1px solid rgba(63, 42, 20, 0.15);
+        border: 1px solid rgba(114, 88, 60, 0.2);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
     }
 }
 
-/* ==========================================================================
-   3. HEADER
-   ========================================================================== */
+/* ========================================================================== 
+3. Header
+========================================================================== */
+
 header {
     position: relative;
     z-index: 10;
     display: grid;
     grid-template-columns: 2.5rem 1fr 2.5rem;
     align-items: center;
-    padding: var(--space-md);
-    background-color: var(--bg-page);
-    border-bottom: 1px solid rgba(63, 42, 20, 0.12);
+    padding: 16px 20px;
+    border-bottom: 1px solid rgba(114, 88, 60, 0.12);
 
     button {
         background: none;
         border: none;
         color: var(--color-primary);
-        font-size: 1.5rem;
+        font-size: 20px;
         cursor: pointer;
         transition: transform 0.2s ease;
 
@@ -145,91 +155,161 @@ header {
 
     h1 {
         text-align: center;
-        font-size: var(--font-size-h2);
+        font-size: 20px;
     }
 }
 
 /* ========================================================================== 
-   4. MAIN 
-   ========================================================================== */
+4. Main - Kaartpagina
+========================================================================== */
+
 main {
     flex: 1;
     position: relative;
     display: flex;
     align-items: flex-end;
     overflow: hidden;
-    
-    /* Kaart op de achtergrond (index.html) */
+
+    /* Kaart-achtergrond (index.html) */
     > img {
         position: absolute;
-        top: 80%;
+        top: 60%;
         left: 0;
         z-index: 0;
         transform-origin: center;
-        transform: rotate(90deg) scale(4.5);
+        transform: rotate(90deg) scale(4.5) translate(0, 0);
     }
 
     /* Interactieve pin op de kaart */
     .pin {
         position: absolute;
-        top: 20%;
+        top: 25%;
         left: 60%;
         z-index: 5;
-        width: 80px;
+        width: 75px;
         transform: translate(-50%, -100%);
         background: none;
         border: none;
         cursor: pointer;
-        
+
         img {
-            display: block;
             width: 100%;
             height: auto;
         }
     }
 
-    /* Onderste paneel (sheet) */
+    /* Pop-up paneel onderaan op index.html */
     section {
         position: relative;
         z-index: 10;
         width: 100%;
-        max-height: 75%;
+        max-height: 70%;
         overflow-y: auto;
-        background-color: var(--bg-page);
-        border-radius: 28px 28px 0 0;
-        padding: var(--space-md) var(--space-lg);
+        background-color: var(--bg-card);
+        border-radius: 30px 30px 0 0;
+        padding: 18px 20px 14px 20px;
         box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.15);
 
         @media (min-width: 768px) {
-            padding: var(--space-lg) var(--space-xl);
+            padding: 24px 30px;
         }
-    
+    }
+
     /* Tabbladen (Kaartoverzicht / Plantencollectie) */
-        nav {
-            display: flex;
-            gap: var(--space-xs);
-            width: fit-content;
-            margin: 0 auto var(--space-md) auto;
-            padding: var(--space-xs);
-            background-color: var(--bg-surface);
-            border-radius: 20px;
+    nav {
+        display: flex;
+        gap: 4px;
+        width: fit-content;
+        margin: 0 auto 16px auto;
+        padding: 5px;
+        background-color: var(--bg-card-soft);
+        border-radius: 20px;
 
-            a {
-                text-decoration: none;
-                padding: var(--space-sm) var(--space-md);
-                font-size: var(--font-size-micro);
-                font-weight: var(--font-weight-semibold);
-                color: var(--color-on-surface);
+        a {
+            text-decoration: none;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: var(--font-weight-semibold);
+            color: var(--color-on-surface);
+            border-radius: 16px;
+            white-space: nowrap;
+            transition: background-color 0.2s ease, color 0.2s ease;
+
+            &:hover {
+                background-color: var(--bg-surface-hover);
+            }
+
+            &.active {
+                background-color: var(--color-on-surface);
+                color: #F6EBDB;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+            }
+        }
+    }
+
+    /* Uitklapbare plantinfo op index.html */
+    details {
+        summary {
+            list-style: none;
+            cursor: pointer;
+            display: grid;
+            grid-template-columns: 1fr 110px;
+            column-gap: 16px;
+            row-gap: 4px;
+            align-items: center;
+
+            &::-webkit-details-marker {
+                display: none;
+            }
+
+            &::marker {
+                content: "";
+            }
+
+            h2 {
+                grid-column: 1;
+                grid-row: 1;
+                align-self: end;
+                font-size: 18px;
+            }
+
+            i, em {
+                grid-column: 1;
+                grid-row: 2;
+                align-self: start;
+                font-size: 13px;
+                font-style: italic;
+                opacity: 0.8;
+            }
+
+            img {
+                grid-column: 2;
+                grid-row: 1 / 3;
+                width: 110px;
+                height: 120px;
+                object-fit: cover;
                 border-radius: 16px;
-                transition: background-color 0.2s ease, color 0.2s ease;
+            }
 
-                &:hover {
-                    background-color: var(--bg-surface-hover);
+            @media (min-width: 768px) {
+                grid-template-columns: 1fr 150px;
+                column-gap: 24px;
+
+                h2 {
+                    font-size: 22px;
                 }
 
-                &.active {
-                    background-color: var(--color-on-surface);
-                    color: #F6EBDB;
+                img {
+                    width: 150px;
+                    height: 150px;
                 }
             }
         }
+
+        p {
+            font-size: 13px;
+            line-height: 1.45;
+            margin-top: 10px;
+        }
+    }
+}
