@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kaartoverzicht - Prototype</title>
+    <title>Veldverkenner - Bloemenveld Frankendael</title>
     <link rel="stylesheet" href="https://mikahartono007.github.io/look-and-feel-styleguide/styleguide.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,7 +16,49 @@
         </button>
         <h1>Veldverkenner</h1>
     </header>
- 
+    
+        <main class="kaart">
+        <img src="assets/Bloemenveld_kaart.svg" alt="Kaart van het bloemenveld" class="map-image">
+
+        <button class="pin-plant" type="button">
+            <img src="assets/Pin_plant-02.svg" alt="Bekijk Witte Dovenetel op de kaart" width="65" height="65">
+        </button>
+
+        <section class="popup-card">
+        <nav class="tabs">
+    <h2 class="visually-hidden">Weergave</h2>
+    <ul>
+        <li>
+            <a href="index.html" class="active">
+                Kaart Overzicht <span class="visually-hidden">(Huidige pagina)</span>
+            </a>
+        </li>
+        <li><a href="collectie.html">Plantencollectie</a></li>
+    </ul>
+</nav>   
+
+            <article class="plant-info">
+                <div class="text-content">
+                    <h2>Witte Dovenetel</h2>
+                    <p class="scientific-name" lang="la">Lamium album</p>
+                    <p class="description">
+                    <strong>Lijkt op brandnetel maar prikt niet.</strong> Bloeit lang door zacht weer.
+                    </p>
+                    <p class="ecological-role">
+                        <strong>Ecologische rol:</strong> Hommels halen nectar via "gaatjes" in de bloem en voor veel vlinders een plant van waarde.
+                    </p>
+                </div>
+
+                <img src="assets/Dovenetel.jpg" alt="Witte dovenetel in bloei met groene bladeren" width="110" height="120">
+            </article>
+
+            <button class="arrow-btn" type="button">
+                &#9662;
+                <span class="visually-hidden">Inklappen of uitklappen</span>
+            </button>
+        </section>
+    </main>
+
     <footer>
         <nav>
             <h2 class="visually-hidden">Hoofdnavigatie</h2>
@@ -28,13 +70,13 @@
                     </a>
                 </li>
                 <li>
-                    <a href="veldverkenner.html" class="active">
+                    <a href="index.html" class="active">
                         <img src="assets/icon-03.svg" alt="" width="24" height="24">
                         Veldverkenner
                     </a>
                 </li>
                 <li>
-                    <a href="nieuws.html">
+                    <a href="#.html">
                         <img src="assets/icon-04.svg" alt="" width="24" height="24">
                         Nieuws
                     </a>

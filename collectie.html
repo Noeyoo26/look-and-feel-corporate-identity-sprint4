@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bloemenveld Prototype - Plantencollectie</title>
+    <title>Plantencollectie - Bloemenveld Frankendael</title>
+    <link rel="stylesheet" href="https://mikahartono007.github.io/look-and-feel-styleguide/styleguide.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,77 +19,89 @@
 
    <main class="collectie">
     <section>
-        <nav>
+        <nav class="collectie">
             <h2 class="visually-hidden">Weergave</h2>
-            <a href="index.html">Kaartoverzicht</a>
-            <a href="collectie.html" class="active">
-                Plantencollectie <span class="visually-hidden">(Huidige pagina)</span>
-            </a>
+            <ul>
+            <li><a href="index.html">Kaart Overzicht</a></li>
+                <li>
+                    <a href="collectie.html" class="active">
+                        Plantencollectie <span class="visually-hidden">(Huidige pagina)</span>
+                    </a>
+                </li>
+            </ul>
         </nav>
-    
-    </section>
-        <h2>Alle planten</h2>
-        <p>Ontdek planten in Bloemenveld Frankendael.</p>
 
-        <article>
-            <details>
-                <summary>
-                    <h3>Witte Dovenetel</h3>
-                    <i lang="la">Taraxacum officinale</i>
-                    <span>Lenten</span>
-                    <img src="assets/Dovenetel.jpg" alt="Witte Dovenetel in bloei">
-                </summary>
-                
-                <p></p><strong>Lijkt op brandnetel maar prikt niet.</strong> Bloeit lang door zacht weer.</p>
-                <p><strong>Ecologische rol:</strong> Hommels halen nectar via "gaatjes" in de bloem en voor veel vlinders een plant van waarde.</p>
-            </details>
-        </article>
+        <section class="plant-list">
+            <h2>Alle planten</h2>
+            <p class="intro">Ontdek planten in Bloemenveld Frankendael.</p>
 
-        <article>
-            <details>
-                <summary>
-                    <h3>Paardenbloem</h3>
-                    <i lang="la">Taraxacum officinale</i>
-                    <span>Zomer</span>
-                    <img src="assets/Paardenbloem.jpg" alt="Paardenbloem in bloei">
-                </summary>
+            <article>
+                <details>
+                    <summary>
+                        <div>
+                            <h3>Witte Dovenetel</h3>
+                            <i lang="la">Lamium album</i>
+                            <span>Lente</span>
+                        </div>
+                        <img src="assets/Dovenetel.jpg" alt="Witte Dovenetel in bloei" width="120" height="90">
+                    </summary>
 
-                <p><strong>Belangrijke vroege voedingsbron voor bijen.</strong> Bekend om de gele bloemen en pluisbollen.</p>
-                <p><strong>Ecologische rol:</strong> Biedt veel stuifmeel en nectar vroeg in het seizoen.</p>
-            </details>
-        </article>
-    
-        <article>
-            <details>
-                <summary>
-                    <h3>Madeliefje</h3>
-                    <i lang="la">Bellis perennis</i>
-                    <span>Algemeen</span>
-                    <img src="assets/Madeliefje.jpg" alt="Madeliefjes in bloei">
-                </summary>
+                    <p><strong>Lijkt op brandnetel maar prikt niet.</strong> Bloeit lang door zacht weer.</p>
+                    <p><strong>Ecologische rol:</strong> Hommels halen nectar via "gaatjes" in de bloem en voor veel vlinders een plant van waarde.</p>
+                </details>
+            </article>
 
-                <p><strong>Blijft het hele jaar door bloeien.</strong> Sluit 's nachts en bij regenweer.</p>
-                <p><strong>Ecologische rol:</strong> Aantrekkelijk voor kleine zweefvliegen en kevers.</p>
-            </details>
-        </article>
+            <article>
+                <details>
+                    <summary>
+                        <div>
+                            <h3>Paardenbloem</h3>
+                            <i lang="la">Taraxacum officinale</i>
+                            <span>Zomer</span>
+                        </div>
+                        <img src="assets/Paardenbloem.jpg" alt="Paardenbloem in bloei" width="120" height="90">
+                    </summary>
 
-        <article>
-            <details>
-                <summary>
-                    <h3>Brandnetel</h3>
-                    <i lang="la">Urtica dioica</i>
-                    <span>Heel het jaar</span>
-                    <img src="assets/brandnetel.jpg" alt="groene brandnetel">
-                </summary>
+                    <p><strong>Belangrijke vroege voedingsbron voor bijen.</strong> Bekend om de gele bloemen en pluisbollen.</p>
+                    <p><strong>Ecologische rol:</strong> Biedt veel stuifmeel en nectar vroeg in het seizoen.</p>
+                </details>
+            </article>
 
-                <p><strong>Waardplant voor rupsen van vlinders.</strong> Bekend om brandharen.</p>
-                <p><strong>Ecologische rol:</strong> Essentieel voor de voortplanting van verschillende dagvlindersoorten.</p>
-            </details>
-        </article>
-    </section>
-</main>
+            <article>
+                <details>
+                    <summary>
+                        <div>
+                            <h3>Madeliefje</h3>
+                            <i lang="la">Bellis perennis</i>
+                            <span>Algemeen</span>
+                        </div>
+                        <img src="assets/Madeliefje.jpg" alt="Madeliefjes in bloei" width="120" height="90">
+                    </summary>
 
-<footer>
+                    <p><strong>Blijft het hele jaar door bloeien.</strong> Sluit 's nachts en bij regenweer.</p>
+                    <p><strong>Ecologische rol:</strong> Aantrekkelijk voor kleine zweefvliegen en kevers.</p>
+                </details>
+            </article>
+
+            <article>
+                <details>
+                    <summary>
+                        <div>
+                            <h3>Brandnetel</h3>
+                            <i lang="la">Urtica dioica</i>
+                            <span>Heel het jaar</span>
+                        </div>
+                        <img src="assets/brandnetel.jpg" alt="Groene brandnetel" width="120" height="90">
+                    </summary>
+
+                    <p><strong>Waardplant voor rupsen van vlinders.</strong> Bekend om brandharen.</p>
+                    <p><strong>Ecologische rol:</strong> Essentieel voor de voortplanting van verschillende dagvlindersoorten.</p>
+                </details>
+            </article>
+        </section>
+    </main>
+
+    <footer>
         <nav>
             <h2 class="visually-hidden">Hoofdnavigatie</h2>
             <ul>
@@ -99,13 +112,13 @@
                     </a>
                 </li>
                 <li>
-                    <a href="veldverkenner.html">
+                    <a href="index.html">
                         <img src="assets/icon-03.svg" alt="" width="24" height="24">
                         Veldverkenner
                     </a>
                 </li>
                 <li>
-                    <a href="nieuws.html">
+                    <a href="#">
                         <img src="assets/icon-04.svg" alt="" width="24" height="24">
                         Nieuws
                     </a>
