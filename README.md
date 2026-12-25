@@ -12,6 +12,8 @@ Voordat ik begon met het bouwen van de web-app, heb ik eerst in Figma een styleg
 
 Tussen beide weergaven wissel je via de tabs bovenin of de navigatiebalk onderaan. Daarnaast past de vormgeving zich automatisch aan op de light- en dark-mode instelling van je apparaat.
 
+<img width="400" height="auto" alt="Screenshot 2026-12-25 at 22 46 29" src="https://github.com/user-attachments/assets/2317ceb2-806c-402c-92cc-6567f83a9555" /> <img width="auto" height="438" alt="Screenshot 2026-12-25 at 22 47 01" src="https://github.com/user-attachments/assets/f1e8a0a6-c4a1-4466-bd82-8032958bdd39" />
+
 
  **Gezamenlijke styleguide:**
  **Live bekijken:** 
